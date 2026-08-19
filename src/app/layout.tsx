@@ -43,6 +43,9 @@ export const metadata: Metadata = {
   creator: 'Brindavan Gardens',
   publisher: 'Manteis Recordings',
   metadataBase: new URL(SITE_URL),
+  icons: {
+    icon: '/favicon.svg',
+  },
   alternates: {
     canonical: SITE_URL,
   },

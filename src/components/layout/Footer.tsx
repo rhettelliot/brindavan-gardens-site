@@ -34,7 +34,7 @@ export function Footer() {
             </span>
             <div className="flex flex-col gap-2">
               <a
-                href="#"
+                href="/"
                 className="inline-flex items-center min-h-[44px] font-mono text-[11px] tracking-[0.25em] uppercase text-gold-dim hover:text-gold transition-colors duration-300 w-fit group relative py-0.5"
               >
                 Home
